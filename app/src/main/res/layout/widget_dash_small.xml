@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" android:id="@+id/w_root" android:layout_width="match_parent" android:layout_height="match_parent">
+    <ImageView android:id="@+id/w_bg" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="fitXY" android:src="@drawable/wg_shape" android:importantForAccessibility="no" />
+    <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:padding="12dp">
+        <TextView android:id="@+id/w_date" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textSize="11sp" android:maxLines="1" android:ellipsize="end" android:fontFamily="sans-serif-medium" android:textStyle="bold" android:letterSpacing="0.08"/>
+        <FrameLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1">
+            <FrameLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="center"><FrameLayout android:layout_width="92dp" android:layout_height="92dp">
+            <ImageView android:id="@+id/w_ring" android:layout_width="match_parent" android:layout_height="match_parent" android:importantForAccessibility="no" />
+            <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="center" android:gravity="center_horizontal" android:orientation="vertical">
+                <TextView android:id="@+id/w_pct" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textSize="24sp" android:maxLines="1" android:ellipsize="end" android:fontFamily="sans-serif-medium" android:textStyle="bold" />
+                <TextView android:id="@+id/w_pct_label" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textSize="10sp" android:maxLines="1" android:ellipsize="end" android:fontFamily="sans-serif-medium" />
+            </LinearLayout>
+        </FrameLayout></FrameLayout>
+        </FrameLayout>
+        <TextView android:id="@+id/w_sub" android:layout_width="match_parent" android:layout_height="wrap_content" android:textSize="12sp" android:maxLines="1" android:ellipsize="end" android:fontFamily="sans-serif-medium" android:gravity="center"/>
+    </LinearLayout>
+</FrameLayout>

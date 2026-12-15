@@ -1,0 +1,9 @@
+<resources>
+    <color name="brand">#4F46E5</color>
+    <color name="splash_bg">#F8F9FC</color>
+    <color name="widget_bg">#FFFFFFFF</color>
+    <color name="widget_text">#FF111827</color>
+    <color name="widget_subtext">#FF6B7280</color>
+    <color name="widget_accent">#FF4F46E5</color>
+    <color name="widget_track">#FFE0E7FF</color>
+</resources>

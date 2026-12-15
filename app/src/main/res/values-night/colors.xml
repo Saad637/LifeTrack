@@ -1,0 +1,8 @@
+<resources>
+    <color name="splash_bg">#0F1117</color>
+    <color name="widget_bg">#FF1B1F29</color>
+    <color name="widget_text">#FFE5E7EB</color>
+    <color name="widget_subtext">#FFAEB4C0</color>
+    <color name="widget_accent">#FFA5B4FC</color>
+    <color name="widget_track">#FF2B303D</color>
+</resources>
